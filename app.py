@@ -17,7 +17,14 @@ HERE = Path(__file__).parent
 st.set_page_config(page_title="SudokuMind", page_icon="🧩", layout="wide")
 st.markdown("""
 <style>
-.block-container {padding-top: 3rem;}
+.block-container {padding-top: 2.5rem;}
+.banner {background: linear-gradient(100deg, #134e4a, #0f766e 60%, #0891b2); color: #fff;
+         border-radius: 14px; padding: 1.3rem 1.7rem; margin-bottom: 1rem;}
+.banner b {font-size: 1.9rem; line-height: 1.3; display: block;}
+.banner span {font-size: 1rem; opacity: .92;}
+[data-testid="stMetric"] {background: #f0fdfa; border: 1px solid #ccfbf1; border-radius: 12px;
+                          padding: .7rem 1rem;}
+[data-testid="stSidebar"] {background: #f1f5f9;}
 textarea {font-family: monospace !important;}
 .sudoku {border-collapse: collapse; margin: .25rem 0 1rem;}
 .sudoku td {width: 2.6rem; height: 2.6rem; text-align: center; font-size: 1.2rem;
@@ -75,8 +82,8 @@ with st.sidebar:
     right.button("Make new", on_click=make_new, width="stretch")
     st.text_area("Or type your own (0 or . means empty)", key="text", height=290)
 
-st.title("SudokuMind")
-st.caption("An AI agent that solves with logic first, searches only when it must, and explains why.")
+st.markdown("<div class='banner'><b>SudokuMind</b><span>An AI agent that solves with logic first, "
+            "searches only when it must, and explains why.</span></div>", unsafe_allow_html=True)
 
 try:
     puzzle = parse(st.session_state.text)
