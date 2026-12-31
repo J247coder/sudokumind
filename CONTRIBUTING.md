@@ -2,13 +2,14 @@
 
 ## Team
 
-| Who | Contribution |
-|---|---|
-| Javeria | Chose the project, set the requirements, owns the GitHub repository, records the demonstration |
-| Rimsha Sana | Team member. Code contributions, if any, appear in the commit history |
-| Claude (AI coding agent) | Wrote the first version of the code, tests, results and documents |
+The team has two members, with the instructor's permission.
 
-The commit history shows who made each change. The use of AI is described in [AI_USAGE.md](AI_USAGE.md).
+| Member | Contribution |
+|---|---|
+| Javeria | Chose the project, set the requirements, owns the GitHub repository, tested the notebook in Google Colab, records the demonstration |
+| Rimsha Sana | Team member. Add your work here when it is done |
+
+The first version of the code and documents was made with an AI coding agent. [AI_USAGE.md](AI_USAGE.md) explains how. The commit history shows who made each change.
 
 ## How to add a change
 

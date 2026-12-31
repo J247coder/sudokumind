@@ -4,6 +4,8 @@ An AI agent that solves Sudoku with logic first, searches only when it must, and
 
 Complex Computing Problem, Introduction to Artificial Intelligence, UMT. Based on catalogue option **C02: Intelligent puzzle solver suite**.
 
+**Team:** Javeria and Rimsha Sana
+
 ![The solve screen](docs/screenshots/1_solve.png)
 
 ## Problem
