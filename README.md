@@ -6,6 +6,8 @@ Complex Computing Problem, Introduction to Artificial Intelligence, UMT. Based o
 
 **Team:** Javeria and Rimsha Sana
 
+**Live app:** https://sudokumind-bwkl5dfkwpervkmzjghlwn.streamlit.app/
+
 ![The solve screen](docs/screenshots/1_solve.png)
 
 ## Problem

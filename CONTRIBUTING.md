@@ -6,7 +6,7 @@ The team has two members, with the instructor's permission.
 
 | Member | Contribution |
 |---|---|
-| Javeria | Chose the project, set the requirements, owns the GitHub repository, tested the notebook in Google Colab, records the demonstration |
+| Javeria | Chose the project, set the requirements, owns the GitHub repository, deployed the app on Streamlit Community Cloud, records the demonstration |
 | Rimsha Sana | Team member. Add your work here when it is done |
 
 The first version of the code and documents was made with an AI coding agent. [AI_USAGE.md](AI_USAGE.md) explains how. The commit history shows who made each change.
