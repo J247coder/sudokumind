@@ -38,8 +38,8 @@ def naked_single(cands):
     for cell, values in cands.items():
         if len(values) == 1:
             value = next(iter(values))
-            return Step("naked single", f"{name(cell)} must be {value}: every other number is "
-                        "already ruled out for this cell.", cell, value)
+            return Step("naked single", f"{name(cell)} must be {value}: every other number "
+                        "is already ruled out.", cell, value)
 
 
 def hidden_single(cands):
