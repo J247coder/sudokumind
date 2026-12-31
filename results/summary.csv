@@ -1,0 +1,25 @@
+level,method,puzzles,solved,median_nodes,max_nodes,median_ms,max_ms
+easy,Naive backtracking,25,25,116.0,452.0,0.36,1.49
+easy,Best-first search,25,25,0.0,0.0,0.25,0.31
+easy,CSP (MRV + propagation),25,25,0.0,0.0,0.25,0.26
+easy,Logic rules only,25,25,0.0,0.0,0.16,0.22
+easy,Hybrid agent,25,25,0.0,0.0,2.48,2.67
+easy,OR-Tools CP-SAT,25,25,,,1.0,1.1
+medium,Naive backtracking,25,25,962.0,4909.0,3.48,17.13
+medium,Best-first search,25,25,6.0,18.0,0.44,0.94
+medium,CSP (MRV + propagation),25,25,4.0,14.0,0.38,0.78
+medium,Logic rules only,25,25,0.0,0.0,0.35,0.66
+medium,Hybrid agent,25,25,0.0,0.0,3.12,4.24
+medium,OR-Tools CP-SAT,25,25,,,1.22,1.7
+hard,Naive backtracking,25,24,42857.0,1000000.0,151.1,3802.2
+hard,Best-first search,25,25,20.0,1058.0,0.84,25.16
+hard,CSP (MRV + propagation),25,25,25.0,310.0,0.99,7.19
+hard,Logic rules only,25,25,0.0,0.0,0.98,2.75
+hard,Hybrid agent,25,25,0.0,0.0,4.32,6.38
+hard,OR-Tools CP-SAT,25,25,,,2.32,4.66
+expert,Naive backtracking,25,25,26145.0,197192.0,90.64,1130.06
+expert,Best-first search,25,25,64.0,666.0,2.02,17.08
+expert,CSP (MRV + propagation),25,25,49.0,484.0,1.83,17.08
+expert,Logic rules only,25,0,0.0,0.0,1.49,5.64
+expert,Hybrid agent,25,25,8.0,58.0,3.42,7.62
+expert,OR-Tools CP-SAT,25,25,,,2.64,3.99

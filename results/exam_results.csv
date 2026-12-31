@@ -1,0 +1,14 @@
+closed,exams,greedy_placed,csp_placed,csp_clashes,csp_guesses,exams_moved
+nothing,10,9,10,0,10,0
+Mon 9:00 / Hall,10,9,10,0,10,6
+Mon 9:00 / Room 101,10,9,10,0,10,5
+Mon 9:00 / Room 102,10,9,10,0,10,4
+Mon 1:00 / Hall,10,9,10,0,10,10
+Mon 1:00 / Room 101,10,9,10,0,10,2
+Mon 1:00 / Room 102,10,9,10,0,10,1
+Tue 9:00 / Hall,10,9,10,0,10,1
+Tue 9:00 / Room 101,10,9,10,0,10,0
+Tue 9:00 / Room 102,10,9,10,0,10,0
+Tue 1:00 / Hall,10,9,10,0,10,4
+Tue 1:00 / Room 101,10,9,10,0,10,3
+Tue 1:00 / Room 102,10,9,10,0,10,2
