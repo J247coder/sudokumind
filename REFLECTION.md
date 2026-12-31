@@ -24,12 +24,8 @@
 - Exam preferences with a score
 - Read a puzzle from a photo
 
-## Team reflection
+## Challenges
 
-*Each member writes 3-4 sentences in their own words: what was difficult, what you learned, what you would change.*
-
-**Javeria:** _to be written_
-
-**Rimsha Sana:** _to be written_
-
-**Third member:** _to be written_
+- Counting work fairly: a guess in naive search is cheap, and a guess in the CSP does more work. We report both guesses and time.
+- Explaining search: a number found by search has no simple reason, so the app says this openly.
+- Showing 0 on a log chart: a log axis has no zero, so bars with 0 guesses are drawn flat and labelled.

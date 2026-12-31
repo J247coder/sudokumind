@@ -2,13 +2,13 @@
 
 ## Team
 
-| Member | Responsibility | Files | Contribution |
-|---|---|---|---|
-| Javeria | _to be filled_ | | |
-| Rimsha Sana | _to be filled_ | | |
-| _Third member_ | _to be filled_ | | |
+| Who | Contribution |
+|---|---|
+| Javeria | Chose the project, set the requirements, owns the GitHub repository, records the demonstration |
+| Rimsha Sana | Team member. Code contributions, if any, appear in the commit history |
+| Claude (AI coding agent) | Wrote the first version of the code, tests, results and documents |
 
-Write only work you really did. The commit history will be compared with this table. The first version was made with an AI agent, see [AI_USAGE.md](AI_USAGE.md).
+The commit history shows who made each change. The use of AI is described in [AI_USAGE.md](AI_USAGE.md).
 
 ## How to add a change
 
@@ -17,4 +17,4 @@ Write only work you really did. The commit history will be compared with this ta
 3. Change the code and add a test.
 4. Run `python -m pytest`. Everything must pass.
 5. Commit with your own account: `git commit -m "Add naked triple rule"`
-6. Push the branch and open a pull request. Another member reviews it.
+6. Push the branch and open a pull request. The other member reviews it.
