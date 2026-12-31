@@ -101,3 +101,7 @@ docs/               architecture, screenshots, sample output
 ```
 
 Other documents: [DECISIONS](DECISIONS.md), [FLOW](FLOW.md), [AI_USAGE](AI_USAGE.md), [CONTRIBUTING](CONTRIBUTING.md), [REFLECTION](REFLECTION.md), [AGENTS](AGENTS.md).
+
+## Google Colab
+
+Open `SudokuMind_Colab.ipynb` in Google Colab and run the cells in order.
