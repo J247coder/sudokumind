@@ -44,6 +44,6 @@ _Add the prompts you use later (for example, asking the AI to explain a file)._
 
 | Tool | Used for | Limitation found |
 |---|---|---|
-| Google OR-Tools (CP-SAT) | Independent check of all answers | Gives an answer but no human-style reason; on small puzzles, setup makes it slower than our CSP on easy, medium and hard levels |
+| Google OR-Tools (CP-SAT) | Independent check of all answers | Gives an answer but no human-style reason; its median time was higher than our CSP on all four levels, because setup takes time on small problems |
 | Streamlit | Web app and its automatic tests | Runs the whole page again on each click, so data must be kept in `session_state` |
 | pytest | Automatic tests | Shows that the tested cases work, not that every case works |
