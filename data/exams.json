@@ -1,0 +1,84 @@
+{
+  "note": "Synthetic sample data. Names and numbers are made up.",
+  "slots": [
+    "Mon 9:00",
+    "Mon 1:00",
+    "Tue 9:00",
+    "Tue 1:00"
+  ],
+  "rooms": {
+    "Hall": 100,
+    "Room 101": 50,
+    "Room 102": 45
+  },
+  "groups": {
+    "AI-3": 40,
+    "AI-5": 45,
+    "CS-3": 48,
+    "CS-5": 42
+  },
+  "courses": {
+    "English": {
+      "groups": [
+        "CS-5"
+      ],
+      "teacher": "Teacher A"
+    },
+    "Statistics": {
+      "groups": [
+        "AI-3"
+      ],
+      "teacher": "Teacher B"
+    },
+    "Databases": {
+      "groups": [
+        "CS-3"
+      ],
+      "teacher": "Teacher C"
+    },
+    "Machine Learning": {
+      "groups": [
+        "AI-5"
+      ],
+      "teacher": "Teacher D"
+    },
+    "Networks": {
+      "groups": [
+        "CS-5"
+      ],
+      "teacher": "Teacher E"
+    },
+    "Data Structures": {
+      "groups": [
+        "AI-3",
+        "CS-3"
+      ],
+      "teacher": "Teacher D"
+    },
+    "Operating Systems": {
+      "groups": [
+        "CS-3"
+      ],
+      "teacher": "Teacher E"
+    },
+    "Artificial Intelligence": {
+      "groups": [
+        "AI-5",
+        "CS-5"
+      ],
+      "teacher": "Teacher A"
+    },
+    "Linear Algebra": {
+      "groups": [
+        "AI-3"
+      ],
+      "teacher": "Teacher B"
+    },
+    "Software Engineering": {
+      "groups": [
+        "AI-5"
+      ],
+      "teacher": "Teacher C"
+    }
+  }
+}
