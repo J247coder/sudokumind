@@ -2,6 +2,10 @@
 
 ## Solving a Sudoku
 
+![Flow of the system](docs/flow.png)
+
+The same flow in detail:
+
 ```mermaid
 flowchart TD
     A[User types or loads a puzzle] --> B[parse: text to 81 numbers]
